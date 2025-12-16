@@ -1,0 +1,9 @@
+python-telegram-bot
+requests
+beautifulsoup4
+google-generativeai
+Faker
+pandas
+openpyxl
+aiohttp
+python-dotenv
